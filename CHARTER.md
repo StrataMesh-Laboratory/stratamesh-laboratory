@@ -18,7 +18,7 @@ Everything else (portal, Bancada CGU, metaverse OS vocabulary, DAO surfaces) is 
 - Burn to `#0` on resource use
 - Resource proofs and service receipts
 - Threat model and adversarial test harnesses
-- Reference node operation (`FOG-NODE-PT-CM-001`)
+- Reference node operation (`FOG-NODE-PT-SM-001`)
 
 ## Out of scope (until evidence)
 
