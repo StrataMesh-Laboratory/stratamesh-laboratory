@@ -6,7 +6,7 @@ Public registry and charter for **StrataMesh Laboratory** — research DLT for *
 |------|------|
 | Organization | [github.com/StrataMesh-Laboratory](https://github.com/StrataMesh-Laboratory) |
 | Protocol core | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) |
-| Reference Fog Node | [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) (`FOG-NODE-PT-CM-001`) |
+| Spencer-Morais Node | [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) (`FOG-NODE-PT-SM-001`) |
 | Operator entity | [AMCM ENI](https://github.com/amcmorais/amcm-eni) |
 | Public site | https://node.spencer-morais.pt/ |
 | Status pulse | https://node.spencer-morais.pt/status/ |
