@@ -7,7 +7,8 @@ Public registry and charter for **StrataMesh Laboratory** — research DLT for *
 | Organization | [github.com/StrataMesh-Laboratory](https://github.com/StrataMesh-Laboratory) |
 | Protocol core | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) |
 | Spencer-Morais Node | [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) (`FOG-NODE-PT-SM-001`) |
-| Operator entity | [AMCM ENI](https://github.com/amcmorais/amcm-eni) |
+| Institutional operator | ISM (institutional operator, latent; non-commercial project) |
+| Public contact | Casa Spencer-Morais: [+351 308 800 218](tel:+351308800218) |
 | Public site | https://node.spencer-morais.pt/ |
 | Status pulse | https://node.spencer-morais.pt/status/ |
 

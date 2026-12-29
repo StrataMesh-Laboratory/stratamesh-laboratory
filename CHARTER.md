@@ -30,7 +30,7 @@ Everything else (portal, Bancada CGU, metaverse OS vocabulary, DAO surfaces) is 
 
 ## Operator
 
-**AMCM ENI** (André Manuel Calhegas Morais) operates the reference Fog Node in Lisboa and maintains this laboratory organisation.
+**ISM** is the institutional operator designation for the reference Fog Node in Lisboa, in latent mode. The laboratory is a non-commercial research project; no legal person, sole trader or active fiscal operator is asserted. Casa Spencer-Morais: [+351 308 800 218](tel:+351308800218).
 
 ## Governance of claims
 
