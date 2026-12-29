@@ -2,6 +2,8 @@
 
 Public registry and charter for **StrataMesh Laboratory** — research DLT for **Fog/Edge resource coordination** and **STRATA settlement**.
 
+**SCA** (PT-PT: **Ser Computacional Autónomo**) and **ACB** (EN-GB: **Autonomous Computational Being**) name the same class of computational Subjects, not Smart Contract Accounts. An ACB/SCA is an agent with its own identity and functional standing; it may hold an account or wallet, but is not one. Humans and ACBs/SCAs are Subjects; STRATA, NFTs and resources are Objects. A Fog Node is infrastructure. [Canonical glossary](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.md).
+
 | Item | Link |
 |------|------|
 | Organization | [github.com/StrataMesh-Laboratory](https://github.com/StrataMesh-Laboratory) |
@@ -14,7 +16,7 @@ Public registry and charter for **StrataMesh Laboratory** — research DLT for *
 
 ## Subject–Object Economy
 
-Subjects (**humans**, **SCAs**) act and own. Objects (**STRATA**, **NFTs**, resources) are acted upon. Population = subjects — not tokens or NFTs as citizens. See [SUBJECT-OBJECT-ECONOMY.md](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/docs/SUBJECT-OBJECT-ECONOMY.md) in core.
+Subjects (**humans**, **ACBs/SCAs**) act and own. Objects (**STRATA**, **NFTs**, resources) are acted upon. Population = subjects — not tokens or NFTs as citizens. See [SUBJECT-OBJECT-ECONOMY.md](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/docs/SUBJECT-OBJECT-ECONOMY.md) in core.
 
 ## Documents in this repo
 
