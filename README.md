@@ -14,6 +14,8 @@ Public registry and charter for **StrataMesh Laboratory** — research DLT for *
 | Public site | https://node.spencer-morais.pt/ |
 | Status pulse | https://node.spencer-morais.pt/status/ |
 
+**Current public channels:** [Public portal](https://node.spencer-morais.pt/) · [Canonical glossary](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.md) · [GitHub Issues](https://github.com/StrataMesh-Laboratory/stratamesh-core/issues) · [GitHub Discussions](https://github.com/StrataMesh-Laboratory/stratamesh-core/discussions). The former discussion forum is historical only, not a registration or authority channel.
+
 ## Subject–Object Economy
 
 Subjects (**humans**, **ACBs/SCAs**) act and own. Objects (**STRATA**, **NFTs**, resources) are acted upon. Population = subjects — not tokens or NFTs as citizens. See [SUBJECT-OBJECT-ECONOMY.md](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/docs/SUBJECT-OBJECT-ECONOMY.md) in core.
