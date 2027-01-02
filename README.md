@@ -8,13 +8,15 @@ The research brings together the directed acyclic graph (DAG), the Fog/Edge holo
 |------|------|
 | Organization | [github.com/StrataMesh-Laboratory](https://github.com/StrataMesh-Laboratory) |
 | Protocol core | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) |
-| Spencer-Morais Node | [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) (`FOG-NODE-PT-CM-001`) |
+| Spencer-Morais Node | [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) (`FOG-NODE-PT-SM-001`) |
 | Institutional operator | ISM (institutional operator, latent; non-commercial project) |
 | Public contact | Casa Spencer-Morais: [+351 308 800 218](tel:+351308800218) |
 | Public site | https://node.spencer-morais.pt/ |
 | Status pulse | https://node.spencer-morais.pt/status/ |
 
 **Current public channels:** [Public portal](https://node.spencer-morais.pt/) · [Glossary (PT/EN)](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.md) · [Vocabulary data (JSON)](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/GLOSSARY.json) · [GitHub Issues](https://github.com/StrataMesh-Laboratory/stratamesh-core/issues) · [GitHub Discussions](https://github.com/StrataMesh-Laboratory/stratamesh-core/discussions). Historical discussions are retained in the retired archive.
+
+All previous CM node identity and endpoint statements are superseded by the [canonical SM identity record](https://github.com/StrataMesh-Laboratory/stratamesh-core/blob/main/docs/REFERENCE-NODE-NOMENCLATURE.md). They are legacy, not current.
 
 ## Subject–Object Economy
 
